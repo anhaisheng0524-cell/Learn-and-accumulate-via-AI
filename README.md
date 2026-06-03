@@ -1,111 +1,191 @@
-# AI 学习与实用服务变现工作区（公开版）
+# Learn and Accumulate via AI
 
-这是一个普通人学习 AI、沉淀资产、尝试用 AI 做实用服务变现的公开版工作区。
+[中文说明](README.zh-CN.md)
 
-项目目标不是收藏提示词，而是把每次学习转成：
+An open, early-stage toolkit for turning AI learning into practical learning assets, reusable workflows, and small service offerings.
 
-- 可复用的学习卡
-- 可执行的 SOP
-- 可发布的内容
-- 可交付的服务包
-- 可展示的案例素材
+This repository is built for non-technical Chinese-speaking learners who want to move beyond collecting prompts and start producing useful outcomes:
 
-> 说明：这是脱敏公开版，不包含飞书数据中台配置、客户信息、成交记录明细、私密复盘和可售课程完整课稿。
+- beginner-friendly AI concept cards
+- reusable SOPs and checklists
+- service delivery templates
+- public content examples
+- lightweight monetization experiments
 
-## 当前方向
+> This is a sanitized public version. It does not include private customer records, deal records, internal databases, private reflections, or complete paid-course drafts.
 
-项目目前围绕两条实用服务主线：
+## Why This Exists
 
-1. **AI 视觉设计小单**
-   - 直播贴片
-   - 活动海报
-   - 小红书封面
-   - 朋友圈配图
-
-2. **AI 职场资料与学习服务**
-   - 工作总结
-   - 周报月报
-   - 会议纪要
-   - 述职材料
-   - PPT 大纲和页面文案
-   - 普通人 AI 入门陪跑
-
-## 目录结构
+Many beginner AI learners get stuck in a loop:
 
 ```text
-docs/
-  learning-roadmap/       AI 学习路线与能力地图
-  monetization/           AI 服务变现路径
-
-assets/
-  ordinary-ai-learning/   面向普通人的 AI 学习卡
-  toolkits/               可复用 SOP、判断表、提示词框架
-  content-samples/        朋友圈/私域内容样例
-  posters/                宣传海报和视觉素材
-
-service-packages/         服务包、交付流程、审核清单
+watch tutorials -> collect prompts -> try tools -> forget what was learned
 ```
 
-## 适合谁看
-
-- 想学习 AI 但不知道如何落地的人
-- 想用 AI 做副业小单的人
-- 想把 AI 用到职场资料、PPT、内容生产里的人
-- 想搭建自己 AI 学习资产库的人
-
-## 推荐阅读顺序
-
-1. `docs/learning-roadmap/90天路线图.md`
-2. `docs/learning-roadmap/能力地图.md`
-3. `docs/monetization/AI服务变现双主线.md`
-4. `assets/ordinary-ai-learning/`
-5. `assets/toolkits/`
-6. `service-packages/`
-
-## 核心原则
+This project uses a different loop:
 
 ```text
-学习不是目的，交付才是闭环。
+learn -> review -> extract -> publish -> deliver -> improve
 ```
 
-每个 AI 学习点都尽量转成一个可见成果：
+Every learning topic should become at least one reusable asset: a card, a checklist, an SOP, a service template, or a public explanation.
 
-- 一张学习卡
-- 一份清单
-- 一个 SOP
-- 一段朋友圈内容
-- 一个服务包
-- 一个可展示作品
+## Who It Is For
 
-## 已有公开素材示例
+- AI beginners who want structured learning materials
+- non-technical workers who want to apply AI at work
+- creators who want to turn AI learning into content
+- solo service providers exploring small AI-assisted services
+- educators building Chinese AI literacy material
 
-- AI 新手前 30 天避坑清单
-- AI 提问四象限学习卡
-- Token 和上下文窗口学习卡
-- 长文本喂给 AI 的分段处理 SOP
-- AI 输出质检清单
-- 会议纪要长文本优化交付流程
-- AI 实用服务宣传海报
+## Main Use Cases
 
-## 隐私与边界
+### 1. AI Learning Assets
 
-公开版已排除：
+The repository includes plain-language concept cards and beginner notes for topics such as:
 
-- 飞书连接凭据和表格标识
-- 客户线索和成交记录
-- 私密项目交接摘要
-- 个人复盘明细
-- 可售课程完整课稿
-- 客户原始材料和实操原文
+- AIGC
+- large language models
+- tokens and context windows
+- AI hallucinations and human review
+- prompt communication patterns
 
-如果你想复用这个项目，建议先按自己的情况修改：
+See: [`assets/ordinary-ai-learning`](assets/ordinary-ai-learning)
 
-- 服务方向
-- 目标客户
-- 报价方式
-- 内容发布渠道
-- 交付边界
+### 2. Practical Toolkits
+
+Reusable workflows and checklists for real AI usage:
+
+- long-text processing SOP
+- AI output quality checklist
+- workplace material context template
+- AI communication quadrant
+- DeepSeek beginner SOP
+
+See: [`assets/toolkits`](assets/toolkits)
+
+### 3. Service Packaging
+
+Public examples of how AI-assisted work can become small service packages:
+
+- meeting notes optimization workflow
+- workplace material review checklist
+- trial service package for workplace writing support
+
+See: [`service-packages`](service-packages)
+
+### 4. Content and Poster Samples
+
+Examples of private-domain and social content for explaining AI services in a practical way.
+
+See:
+
+- [`assets/content-samples`](assets/content-samples)
+- [`assets/posters`](assets/posters)
+
+## Repository Structure
+
+```text
+.
+├── assets/
+│   ├── content-samples/
+│   ├── ordinary-ai-learning/
+│   ├── posters/
+│   └── toolkits/
+├── docs/
+│   ├── learning-roadmap/
+│   └── monetization/
+├── examples/
+├── scripts/
+├── service-packages/
+├── templates/
+├── CONTRIBUTING.md
+├── PUBLIC_SCOPE.md
+├── README.md
+└── ROADMAP.md
+```
+
+## Quick Start
+
+1. Read the 90-day learning roadmap:
+   [`docs/learning-roadmap/90天路线图.md`](docs/learning-roadmap/90天路线图.md)
+
+2. Browse the asset index:
+   [`docs/asset-index.md`](docs/asset-index.md)
+
+3. Pick one concept card from:
+   [`assets/ordinary-ai-learning`](assets/ordinary-ai-learning)
+
+4. Use one toolkit, such as:
+   [`assets/toolkits/长文本喂给AI的分段处理SOP.md`](assets/toolkits/长文本喂给AI的分段处理SOP.md)
+
+5. Create your own asset using:
+   [`templates`](templates)
+
+6. Optionally run the starter script:
+
+```bash
+python scripts/generate_learning_asset.py examples/sample-course-note.md --output generated
+```
+
+The script creates a first draft learning card, SOP, review note, and service idea from a course note.
+
+Run the minimal test:
+
+```bash
+python -m unittest discover tests
+```
+
+## Minimal Script
+
+This repository includes a small Python helper:
+
+```text
+scripts/generate_learning_asset.py
+```
+
+It is intentionally simple. The goal is not automation for automation's sake, but to demonstrate a repeatable pattern:
+
+```text
+raw note -> structured learning asset -> reusable template
+```
+
+## Open Source Status
+
+This is an early-stage open resource project. It is not yet a mature software package. The current goal is to keep improving:
+
+- documentation quality
+- reusable templates
+- public learning assets
+- lightweight scripts
+- contribution workflow
+
+## Public Scope
+
+See [`PUBLIC_SCOPE.md`](PUBLIC_SCOPE.md).
+
+The public version excludes:
+
+- private workspace handoff notes
+- private customer data
+- internal database credentials or identifiers
+- transaction details
+- private course drafts
+- customer-provided raw materials
+
+## Contributing
+
+Contributions are welcome, especially:
+
+- improving English translations
+- adding beginner-friendly AI concept cards
+- contributing practical SOPs
+- improving templates
+- improving the learning asset generation script
+- reporting unclear or unsafe advice
+
+See [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## License
 
-本仓库内容默认仅作学习参考。商业复用前请先自行确认素材、文案和服务边界是否适合你的场景。
+See [`LICENSE.md`](LICENSE.md).

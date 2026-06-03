@@ -22,3 +22,7 @@ Thumbs.db
 *.tmp
 *.bak
 ~$*
+generated/
+generated-test/
+__pycache__/
+*.pyc
