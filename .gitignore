@@ -1,0 +1,24 @@
+# Local/private files
+.env
+.env.*
+*.secret
+*.key
+*.pem
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private workspace folders from original project
+.codex/
+.obsidian/workspace*
+09_飞书数据中台/
+11_AI实操/
+05_复盘/
+
+# Temporary files
+*.tmp
+*.bak
+~$*

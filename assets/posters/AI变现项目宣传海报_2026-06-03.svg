@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6fbff"/>
+      <stop offset="0.48" stop-color="#eefcf7"/>
+      <stop offset="1" stop-color="#f8fbff"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b4f6c"/>
+      <stop offset="0.58" stop-color="#0b7f73"/>
+      <stop offset="1" stop-color="#12a594"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffb84d"/>
+      <stop offset="1" stop-color="#25c6a4"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0b4f6c" flood-opacity="0.13"/>
+    </filter>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#0b4f6c" stroke-width="1" opacity="0.055"/>
+    </pattern>
+    <style>
+      .font { font-family: "Microsoft YaHei", "SimHei", sans-serif; }
+      .thin { font-weight: 300; }
+      .regular { font-weight: 400; }
+      .medium { font-weight: 600; }
+      .bold { font-weight: 800; }
+      .dark { fill: #12323c; }
+      .muted { fill: #5b737b; }
+      .white { fill: #ffffff; }
+      .green { fill: #0b7f73; }
+      .gold { fill: #e89b2f; }
+    </style>
+  </defs>
+
+  <rect width="1080" height="1440" fill="url(#bg)"/>
+  <rect width="1080" height="1440" fill="url(#grid)"/>
+
+  <circle cx="914" cy="118" r="150" fill="#25c6a4" opacity="0.09"/>
+  <circle cx="112" cy="1195" r="205" fill="#0b4f6c" opacity="0.055"/>
+  <path d="M80 260C210 180 329 183 452 250C552 304 659 305 780 238C850 199 924 177 1015 195" fill="none" stroke="#25c6a4" stroke-width="3" opacity="0.22"/>
+
+  <g transform="translate(74 74)">
+    <rect x="0" y="0" width="932" height="326" rx="34" fill="url(#hero)" filter="url(#softShadow)"/>
+    <path d="M690 0H932V326H590C696 250 767 146 690 0Z" fill="#ffffff" opacity="0.08"/>
+    <path d="M63 78H207" stroke="#ffffff" stroke-width="4" opacity="0.72"/>
+    <text class="font white bold" x="62" y="142" font-size="72" letter-spacing="0">AI 实用服务</text>
+    <text class="font white regular" x="66" y="196" font-size="31" opacity="0.92">图片 · 资料 · PPT · 学习陪跑</text>
+    <text class="font white medium" x="66" y="260" font-size="36">把想法更快做成可用成果</text>
+    <g transform="translate(700 70)">
+      <rect x="0" y="0" width="202" height="196" rx="24" fill="#ffffff" opacity="0.14"/>
+      <circle cx="65" cy="64" r="28" fill="#ffffff" opacity="0.84"/>
+      <rect x="104" y="45" width="54" height="16" rx="8" fill="#ffffff" opacity="0.72"/>
+      <rect x="45" y="112" width="118" height="16" rx="8" fill="#ffffff" opacity="0.55"/>
+      <rect x="45" y="146" width="84" height="16" rx="8" fill="#ffffff" opacity="0.38"/>
+    </g>
+  </g>
+
+  <g transform="translate(74 448)">
+    <text class="font dark bold" x="0" y="0" font-size="40">我可以帮你做什么</text>
+    <rect x="0" y="24" width="176" height="8" rx="4" fill="url(#accent)"/>
+
+    <g transform="translate(0 78)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="446" height="220" rx="24" fill="#ffffff"/>
+      <circle cx="58" cy="62" r="28" fill="#e7fbf6"/>
+      <path d="M45 63L56 74L76 49" fill="none" stroke="#0b7f73" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="font dark bold" x="98" y="70" font-size="32">AI 图片设计</text>
+      <text class="font muted regular" x="42" y="126" font-size="25">直播贴片 / 海报 / 封面</text>
+      <text class="font muted regular" x="42" y="166" font-size="25">朋友圈配图 / 产品展示图</text>
+    </g>
+
+    <g transform="translate(486 78)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="446" height="220" rx="24" fill="#ffffff"/>
+      <circle cx="58" cy="62" r="28" fill="#eef5ff"/>
+      <rect x="45" y="48" width="28" height="38" rx="6" fill="#0b4f6c" opacity="0.82"/>
+      <rect x="80" y="54" width="30" height="32" rx="6" fill="#25c6a4" opacity="0.86"/>
+      <text class="font dark bold" x="126" y="70" font-size="32">职场资料优化</text>
+      <text class="font muted regular" x="42" y="126" font-size="25">工作总结 / 周报月报</text>
+      <text class="font muted regular" x="42" y="166" font-size="25">会议纪要 / 述职材料</text>
+    </g>
+
+    <g transform="translate(0 330)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="446" height="220" rx="24" fill="#ffffff"/>
+      <circle cx="58" cy="62" r="28" fill="#fff5e6"/>
+      <rect x="42" y="48" width="84" height="54" rx="9" fill="none" stroke="#e89b2f" stroke-width="6"/>
+      <path d="M54 118H116" stroke="#e89b2f" stroke-width="6" stroke-linecap="round"/>
+      <text class="font dark bold" x="148" y="70" font-size="32">PPT 汇报</text>
+      <text class="font muted regular" x="42" y="142" font-size="25">大纲梳理 / 页面文案</text>
+      <text class="font muted regular" x="42" y="180" font-size="25">汇报结构 / 课程课件</text>
+    </g>
+
+    <g transform="translate(486 330)" filter="url(#softShadow)">
+      <rect x="0" y="0" width="446" height="220" rx="24" fill="#ffffff"/>
+      <circle cx="58" cy="62" r="28" fill="#e8fbff"/>
+      <path d="M44 72C54 43 88 39 103 61C114 78 99 102 72 105C52 107 38 94 44 72Z" fill="#12a594" opacity="0.9"/>
+      <text class="font dark bold" x="126" y="70" font-size="32">AI 学习陪跑</text>
+      <text class="font muted regular" x="42" y="126" font-size="25">普通人入门 / 工具使用</text>
+      <text class="font muted regular" x="42" y="166" font-size="25">工作提效 / 副业实操</text>
+    </g>
+  </g>
+
+  <g transform="translate(74 1048)">
+    <rect x="0" y="0" width="932" height="184" rx="30" fill="#12323c"/>
+    <text class="font white bold" x="54" y="64" font-size="34">适合这些情况</text>
+    <text class="font white regular" x="54" y="112" font-size="26" opacity="0.88">想做图、写材料、改 PPT、学 AI，但不想自己摸索太久</text>
+    <rect x="54" y="136" width="318" height="38" rx="19" fill="#25c6a4" opacity="0.95"/>
+    <text class="font white medium" x="78" y="162" font-size="22">小商家 · 职场人 · AI 新手</text>
+  </g>
+
+  <g transform="translate(74 1280)">
+    <rect x="0" y="0" width="932" height="86" rx="26" fill="#ffffff" filter="url(#softShadow)"/>
+    <text class="font dark bold" x="46" y="54" font-size="30">有需求，直接发我一句：</text>
+    <text class="font green bold" x="408" y="54" font-size="30">“我想做一份……”</text>
+    <circle cx="870" cy="43" r="25" fill="#12a594"/>
+    <path d="M862 31L876 43L862 55" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text class="font muted regular" x="74" y="1398" font-size="20">AI service menu / images, documents, PPT and learning support</text>
+</svg>
